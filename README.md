@@ -6,12 +6,21 @@ Where do shipping promises fail, and does a multivariable model beat shipping mo
 
 SQLite · Python · pandas · SciPy · scikit-learn · Power BI
 
+[![Regional delay map and late order counts](https://shubhansh-daga-analytics.evenpier513.chatgpt.site/dataco.jpg)](https://shubhansh-daga-analytics.evenpier513.chatgpt.site/dataco.html)
+
 ## Findings
 
 - **180,519 line items** collapsed to 65,752 orders. After removing 2,855 cancellations, **57.31%** were late.
 - Standard Class accounted for **14,995 delays** despite the lowest late rate.
 - Every First Class order was late. Audit the one-day service definition before interpreting the model.
 - On **12,580 later orders**, logistic regression scored **0.748 ROC AUC** versus 0.744 using shipping mode alone.
+
+<details>
+<summary>Loss exposure and shipping mode comparison</summary>
+
+![Loss exposure and shipping mode comparison](https://shubhansh-daga-analytics.evenpier513.chatgpt.site/dataco-risk.jpg)
+
+</details>
 
 ![Two-page visual briefing from the analysis](https://shubhansh-daga-analytics.evenpier513.chatgpt.site/dataco.gif)
 
